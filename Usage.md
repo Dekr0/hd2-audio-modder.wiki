@@ -150,4 +150,22 @@
     ]
 }
 ```
-- Lastly, we can add the following optional field 
+- Lastly, we can add the following optional field `write_patch_to`. The value of this field can be a path anywhere in your PC. This field tells the audio modding tool to immediately generate a patch to the specified destination, right after patching my audio sources into the corresponding vanilla audio sources in the Adjudicator game archive.
+```json
+{
+    "v": 2,
+    "specs": [
+        {
+            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+            "mapping": {
+                "transient_01": "872092613",
+                "transient_02": "947154282",
+                "transient_03": "81887028",
+                "transient_04": "101340640"
+            },
+            "write_patch_to": "D:\\Program Files\\Steam\\steamapps\\common\\Helldivers 2\\data"
+        }
+    ]
+}
+```
+- In here, I specify to generate a patch in the Helldivers 2 game data directory.
