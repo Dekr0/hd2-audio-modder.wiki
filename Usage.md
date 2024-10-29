@@ -179,3 +179,11 @@
 - In the audio modding tool, make sure that the audio modding tool still has the Adjudicator game archive loaded. 
 - Hover mouse cursor on the "File" tab. Under "File" tab, go to "Import". Inside "Import", click on "From spec.json (.wav)"
 - It will show up "File Explorer" to ask you select a given specification file to import your audio sources into the currently opened game archive (In this case, the Adjudicator game archive).
+
+![image](https://github.com/user-attachments/assets/49cbab08-a7b9-4544-984a-074689858acd)
+
+- Locate the specification file you have written and save at Step 5. Once you locate it, click on "Open" to start the import process.
+
+![image](https://github.com/user-attachments/assets/c246dd81-d454-483f-8af4-9382b5f1126a)
+
+
