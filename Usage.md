@@ -39,5 +39,7 @@
 ### Step 1: Locate and Open Game Archive
 - First, we need to locate and open the game archive for Adjudicator. There are two ways to do it. I will explain both.
 #### Option 1
+- Hover mouse cursor onto "File" tab. Under "File" tab, go to "Open". Inside of "Open", click on "From HD2 Data Folder".
 
 ![image](https://github.com/user-attachments/assets/f484d170-4d70-40b3-84d3-16aa56f3ed4c)
+
