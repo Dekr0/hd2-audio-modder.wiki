@@ -64,3 +64,16 @@
 
 - In the middle of tree view, click the arrow to expand and show all audio sources that are associated with Adjudicator.
 
+![image](https://github.com/user-attachments/assets/42cf0d47-16ce-4849-aa2a-d0a61b1b88c6)
+
+- There are number of audio sources that are associated with Adjudicator. Each audio source has an unique number ID associated with it.
+- Since I have modded Adjudicator before, there are four audio sources that are related to main body (the loud and punchy part) of the sound when Adjudicator is firing.
+- The four audio sources we need to change have the following IDs attached to them:
+  - `872092613`
+  - `947154282`
+  - `81887028`
+  - `101340640`
+- Instead of scrolling through the list of audio sources, you can use the search bar on the top right to locate a specific audio source.
+- Paste in `872092613` in the search bar, and hit enter. This should highlight the first audio source whose ID matches the search query.
+
+![image](https://github.com/user-attachments/assets/cffee60f-39cb-481a-8de8-5ce39b39999b)
