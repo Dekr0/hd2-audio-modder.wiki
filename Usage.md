@@ -83,3 +83,9 @@
 - You can also use arrow key (up and down) to navigate the list of audio sources when you're focus in the tree view that sits on the middle. Click anywhere on the tree view to focus it. Hit "Enter" to play the audio of the current blue highlighted audio source.
 ### Step 3: Labelling
 - If you're modding a game archive that you haven't modded before, you will need to go through the list of audio sources to figure out what each audio source is correspond to.
+- Instead of keep tracking the unique IDs of these four audio sources we located Step 2, let give them human-readable names instead.
+  - For `872092613`, let name it `fire_transient_01`
+  - For `947154282`, let name it `fire_transient_02`
+  - For `81887028`, let name it `fire_transient_03`
+  - For `101340640`, let name it `fire_transient_04`
+  - If you're wondering why I name them with `transient`, you can quickly take a look on [this guide](https://youtu.be/_J56n496u6k?si=NhbVkJl4tFlf8mGD&t=186) on how to make gun SFX.
