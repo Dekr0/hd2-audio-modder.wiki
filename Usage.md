@@ -106,11 +106,11 @@
     "v": 2,
 }
 ```
-- In the next line, it must have this key-value pair of `"specs": [],`
+- In the next line, it must have this key-value pair of `"specs": []`
 ```json
 {
     "v": 2,
-    "specs": [],
+    "specs": []
 }
 ```
 - Inside of the pair of square bracket `[]` for field `specs`, we will add the following
@@ -129,7 +129,24 @@
 - After the audio modding tool locate the directory path in field `workspace`, it then reads a list of key-value pairs in field `mapping`.
 - For each key-value pair, the audio modding will look for a `.wav` file with the name specified by the key, inside the directory path specified by `workspace`. Then, it will import and patch it into an audio source with the unique ID specified by the value into the game archive.
 - Here full explanations to clear out the confusion.
-  1. The audio modding tool will first look for `transient_01.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `872092613` in the Adjudicator game archive.
-  2. The audio modding tool will first look for `transient_02.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `947154282` in the Adjudicator game archive.
-  3. The audio modding tool will first look for `transient_03.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `81887028` in the Adjudicator game archive.
-  4. The audio modding tool will first look for `transient_04.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `101340640` in the Adjudicator game archive.
+  1. The audio modding tool will look for `transient_01.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `872092613` in the Adjudicator game archive.
+  2. The audio modding tool will look for `transient_02.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `947154282` in the Adjudicator game archive.
+  3. The audio modding tool will look for `transient_03.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `81887028` in the Adjudicator game archive.
+  4. The audio modding tool will look for `transient_04.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `101340640` in the Adjudicator game archive.
+- At this point, our specification file should look like the following:
+```json
+{
+    "v": 2,
+    "specs": [
+        {
+            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+            "mapping": {
+                "transient_01": "872092613",
+                "transient_02": "947154282",
+                "transient_03": "81887028",
+                "transient_04": "101340640"
+            }
+        }
+    ]
+}
+```
