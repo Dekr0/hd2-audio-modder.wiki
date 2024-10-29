@@ -43,3 +43,9 @@
 
 ![image](https://github.com/user-attachments/assets/f484d170-4d70-40b3-84d3-16aa56f3ed4c)
 
+- A window that similar to "File Explore" will show up. This is the game data folder of Helldivers 2 in your PC.
+- The game archive that is associated Adjudicator is `a66d7cf238070ca7`. If you're working with other audio archives, please refer this spreadsheet for more information.
+
+![image](https://github.com/user-attachments/assets/17642ddf-9f7b-48c1-af45-6a60da9e599a)
+
+- Select the one **without** an file extension, and click on "Open" to open the archive.
