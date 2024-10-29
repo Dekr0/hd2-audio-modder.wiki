@@ -194,3 +194,51 @@
 - Go to your Helldivers 2 game data folder. Confirm that a new patch with name `a66d7cf238070ca7.patch_0` is also generated.
 
 ![image](https://github.com/user-attachments/assets/2bd78c3a-dd1c-4268-ae3d-c2f848440712)
+
+- Before move onto Step 7, open Helldivers 2 and test the patch result of Adjudicator in game.
+### Step 7: Reuse
+- You might see where the direction of this step is going to be. Currently, we only make one single variant of SFX for Adjudicator using G3A3 from Insurgency Sandstorm. We still have to two more to go.
+- Since we already have our labelling and specification file prepare, we can reuse them whenever we want to use different external audio sources, as long as you use the same filename for your external audio sources as your labels do.
+- So, I have my other audio sources for AKM and MK14 prepared and organized in the following manner:
+
+![image](https://github.com/user-attachments/assets/4d8dd97c-d23b-4240-9ae2-5768754237b1)
+
+- They're exactly identical to the one as we're modding G3A3 SFX to the Adjudicator.
+- Now, we can reuse our specification file with some copy & paste and some minor tweaks on the `write_patch_to` fields. Here's our specification file looks like after modification.
+```json
+{
+    "v": 2,
+    "specs": [
+        {
+            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+            "mapping": {
+                "transient_01": "872092613",
+                "transient_02": "947154282",
+                "transient_03": "81887028",
+                "transient_04": "101340640"
+            },
+            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3"
+        },
+		{
+            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM",
+            "mapping": {
+                "transient_01": "872092613",
+                "transient_02": "947154282",
+                "transient_03": "81887028",
+                "transient_04": "101340640"
+            },
+            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM"
+        },
+		{
+            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\MK14",
+            "mapping": {
+                "transient_01": "872092613",
+                "transient_02": "947154282",
+                "transient_03": "81887028",
+                "transient_04": "101340640"
+            },
+            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\MK14"
+        }
+    ]
+}
+```
