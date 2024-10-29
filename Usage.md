@@ -186,4 +186,9 @@
 
 ![image](https://github.com/user-attachments/assets/c246dd81-d454-483f-8af4-9382b5f1126a)
 
+- If everything goes smoothly, you should see four audio sources in the tree view highlighted with white colour. That indicates there are changes happen to those audio sources. 
 
+![image](https://github.com/user-attachments/assets/dfd789eb-b905-4a2b-aafc-53dbff9ffbe3)
+
+
+- Play that four white highlighted audio sources to confirm the results.
