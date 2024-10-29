@@ -229,3 +229,34 @@
 - You can locate and load each patch in the audio modding tool through here, and verify all three patches have distinct fire SFXs.
 
 ![image](https://github.com/user-attachments/assets/1d82c903-e7d7-44a7-9968-16d4710b60c9)
+
+- This concludes end of the walk through tutorial.
+## Syntax and Rules of Specification File
+- If you want to learn more about syntax and rules of specification files, they're using JSON format.
+- The audio modding tool will look for following structure when parsing a specification file.
+```json
+{
+    "v": 2, # Version number for compatibility, currently is must be 2
+    "specs": [ # A list of description blocks that describe how to import wave files into a game archive
+        {
+            "workspace": "...", # It can be relative path or absolute path. If omit, it will use the location where this specification is at
+            "mapping": { 
+                # A list of key-value pairs
+                # key is the name of import wave file in the directory of `workspace`
+                # value is the unique id of an audio source in the currently opened game archive
+                
+                "imported_wav_1": "audio_source_1", # `import_wav_1` in `workspace` will write to `audio_source_1`
+
+                # It can also be an array of unique audio source ID. This means `import_wav_2` will write to 3 different audio sources.
+                "imported_wav_2": ["audio_source_2", "audio_source_3", "audio_source_4"],
+                ...
+            }
+            "write_patch_to": "...", # It can be relative path or absolute path. If omit, no patch will be generated
+        },
+        # You can have as many as blocks like the first one you want
+        { ... },
+        { ... }
+    ],
+    "write_patch_to": "..." # Root level patch generation. It can be relative path or absolute path. If omit, no patch will be generated.
+}
+```
