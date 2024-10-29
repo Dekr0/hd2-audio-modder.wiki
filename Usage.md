@@ -190,5 +190,7 @@
 
 ![image](https://github.com/user-attachments/assets/dfd789eb-b905-4a2b-aafc-53dbff9ffbe3)
 
-
 - Play that four white highlighted audio sources to confirm the results.
+- Go to your Helldivers 2 game data folder. Confirm that a new patch with name `a66d7cf238070ca7.patch_0` is also generated.
+
+![image](https://github.com/user-attachments/assets/2bd78c3a-dd1c-4268-ae3d-c2f848440712)
