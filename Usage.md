@@ -6,7 +6,7 @@
 ## Installation & Running the Executable
 - To use this version of `hd2-audio-modder`, please go to the release page download `hd2-audio-modder`.
   - Windows
-  - Linux
+  - Linux (coming soon)
 - Unzip the archive at a location where you have a convenience access. Please avoid moving the following content since they are crucial to the normal operation of the executable.
   - `vgmstream-win64` folder (`vgmstream-linux` if you're on Linux)
   - `hd2_audio_db.db` file
