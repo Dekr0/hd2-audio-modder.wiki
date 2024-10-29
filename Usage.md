@@ -85,9 +85,23 @@
 - If you're modding a game archive that you haven't modded before, you will need to go through the list of audio sources to figure out what each audio source is correspond to.
 - These four audio sources we located at Step 2 will be randomly selected among four, and play when you fire the Adjudicator. There's no guarantee which will be selected so we need to changes all four of them.
 - Instead of keep tracking the unique IDs of these four audio sources we located Step 2, let give them human-readable names instead. They will be useful in the later part of this tutorial.
-  - For `872092613`, let name it `fire_transient_01`
-  - For `947154282`, let name it `fire_transient_02`
-  - For `81887028`, let name it `fire_transient_03`
-  - For `101340640`, let name it `fire_transient_04`
+  - For `872092613`, let name it `transient_01`
+  - For `947154282`, let name it `transient_02`
+  - For `81887028`, let name it `transient_03`
+  - For `101340640`, let name it `transient_04`
 - If you're wondering why I name them with `transient`, you can quickly take a look on [this guide](https://youtu.be/_J56n496u6k?si=NhbVkJl4tFlf8mGD&t=186) on how to make gun SFX.
 - This is my workflow on labelling and transcribing different audio source, specifically working with weapons and stratagems. If you have a workflow that fit you better, feel free to change it, or leave a message if the current user interface cannot achieve and I will take a look on how to improve the implementation of the user interface.
+### Step 4: Preparing and Organizing Your Own Audio Sources
+- I prepare all my audio sources for the transient part of Adjudicator gun sound, and organize in the following manner
+
+![image](https://github.com/user-attachments/assets/90a0fcec-2645-432c-8e15-356c86a6e713)
+
+- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind when you're moving into Step 5
+### Step 5: Writing Specification File
+- We will write a specification file to tell the audio modding tool how to import my audio sources and patch them into the four vanilla audio sources we located at Step 3.
+- A specification file will also starts a opening curly bracket `{` and ends with a closing curly bracket `}`.
+- Inside the opening curly bracket and closing curly bracket, it will starts with `"v": 2,`.
+```
+{
+    "v": 2,
+}
