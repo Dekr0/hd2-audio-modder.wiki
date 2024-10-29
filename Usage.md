@@ -94,14 +94,37 @@
 ### Step 4: Preparing and Organizing Your Own Audio Sources
 - I prepare all my audio sources for the transient part of Adjudicator gun sound, and organize in the following manner
 
-![image](https://github.com/user-attachments/assets/90a0fcec-2645-432c-8e15-356c86a6e713)
+![image](https://github.com/user-attachments/assets/3ba2ab9e-6743-4dff-92d2-0900ac355d2c)
 
-- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind when you're moving into Step 5
+- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`) when you're moving into Step 5.
 ### Step 5: Writing Specification File
-- We will write a specification file to tell the audio modding tool how to import my audio sources and patch them into the four vanilla audio sources we located at Step 3.
-- A specification file will also starts a opening curly bracket `{` and ends with a closing curly bracket `}`.
-- Inside the opening curly bracket and closing curly bracket, it will starts with `"v": 2,`.
-```
+- We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and patch them into the four vanilla audio sources we located at Step 3.
+- A specification file will starts with a opening curly bracket `{` and ends with a closing curly bracket `}`.
+- Inside the opening curly bracket and closing curly bracket, it must starts with a key-value pair of `"v": 2,`.
+```json
 {
     "v": 2,
 }
+```
+- In the next line, it must have this key-value pair of `"specs": [],`
+```json
+{
+    "v": 2,
+    "specs": [],
+}
+```
+- Inside of the pair of square bracket `[]` for field `specs`, we will add the following
+```json
+{
+    "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+    "mapping": {
+        "transient_01": "872092613",
+        "transient_02": "947154282",
+        "transient_03": "81887028",
+        "transient_04": "101340640"
+    }
+}
+```
+#### Non-technical explanation
+- The above essentially tell the audio modding tool to locate the directory path specified by field `workspace` (In this case, `D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3`).
+- After the audio modding tool locate the directory path in field `workspace`, the audio tool will read the key-value pairs specified by field `mapping`. Fo
