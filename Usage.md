@@ -37,6 +37,9 @@
   - G3A3 from Insurgency Sandstorm
   - Mk14 from Insurgency Sandstorm
 - There's also a folder called `Example` after you unzip the Archive. This folder contains all the audio sources and finalized specification file (`spec.json`) used in this example.
+
+![image](https://github.com/user-attachments/assets/e416c1a9-a4bd-47a5-b7c7-b7bbf519f742)
+
 ### Step 1: Locate and Open Game Archive
 - First, we need to locate and open the game archive for Adjudicator. There are two ways to do it. I will explain both.
 #### Option 1
@@ -44,7 +47,7 @@
 
 ![image](https://github.com/user-attachments/assets/f484d170-4d70-40b3-84d3-16aa56f3ed4c)
 
-- A window that similar to "File ExploreR" will show up. This is the game data folder of Helldivers 2 in your PC.
+- A window that similar to "File Explorer" will show up. This is the game data folder of Helldivers 2 in your PC.
 - The game archive that is associated Adjudicator is `a66d7cf238070ca7`. If you're working with other audio archives, please refer [this spreadsheet](https://docs.google.com/spreadsheets/d/1oQys_OI5DWou4GeRE3mW56j7BIi4M7KftBIPAl1ULFw/edit?gid=828891450#gid=828891450) for more information.
 
 ![image](https://github.com/user-attachments/assets/17642ddf-9f7b-48c1-af45-6a60da9e599a)
@@ -93,13 +96,18 @@
 - If you're wondering why I name them with `transient`, you can quickly take a look on [this guide](https://youtu.be/_J56n496u6k?si=NhbVkJl4tFlf8mGD&t=186) on how to make gun SFX.
 - This is my workflow on labelling and transcribing different audio source, specifically working with weapons and stratagems. If you have a workflow that fit you better, feel free to change it, or leave a message if the current user interface cannot achieve and I will take a look on how to improve the implementation of the user interface.
 ### Step 4: Preparing and Organizing Your Own Audio Sources
-- I prepare all my audio sources for the transient part of Adjudicator gun sound, and organize in the following manner
+- In this step, I will be using the audio sources that comes with installation. I will mod G3A3 SFX into Adjudicator first.
+- The audio sources for G3A3 are in the `Example/G3A3` folder. I already name and organize them in the following manner before releasing the installation:
 
-![image](https://github.com/user-attachments/assets/3ba2ab9e-6743-4dff-92d2-0900ac355d2c)
+![image](https://github.com/user-attachments/assets/8fce6b19-5bbc-458b-9fe2-a1fab44d0b53)
 
-- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`) when you're moving into Step 5.
+- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`) when you're moving into Step 5.
 ### Step 5: Writing Specification File
-- We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3` shown at Step 4, and patch them into the four vanilla audio sources we located at Step 3.
+- We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3` shown at Step 4, and patch them into the four vanilla audio sources we located at Step 3.
+- Let's create a new specification file called `adjudicator.json` in the folder `Example`.
+
+![image](https://github.com/user-attachments/assets/c234084b-e238-4bbe-a1d5-6a4f6c9443ba)
+
 - A specification file will starts with a opening curly bracket `{` and ends with a closing curly bracket `}`.
 - Inside the opening curly bracket and closing curly bracket, it must starts with a key-value pair of `"v": 2,`.
 ```json
@@ -117,7 +125,7 @@
 - Inside of the pair of square bracket `[]` for field `specs`, we will add the following
 ```json
 {
-    "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+    "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
     "mapping": {
         "transient_01": "872092613",
         "transient_02": "947154282",
@@ -126,22 +134,22 @@
     }
 }
 ```
-- The above essentially tells the audio modding tool to locate the directory path specified by field `workspace` (In this case, `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`).
+- The above essentially tells the audio modding tool to locate the directory path specified by field `workspace` (In this case, `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`).
   - The double backslashes is a syntax requirement for JSON format files. Make sure to append an extra backslash whenever there's a single backslash in the path.
 - After the audio modding tool locate the directory path in field `workspace`, it then reads a list of key-value pairs in field `mapping`.
 - For each key-value pair, the audio modding will look for a `.wav` file with the name specified by the key, inside the directory path specified by `workspace`. Then, it will import and patch it into an audio source with the unique ID specified by the value into the Adjudicator game archive.
 - Here full explanations to clear out the confusion.
-  1. The audio modding tool will look for `transient_01.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `872092613` in the Adjudicator game archive.
-  2. The audio modding tool will look for `transient_02.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `947154282` in the Adjudicator game archive.
-  3. The audio modding tool will look for `transient_03.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `81887028` in the Adjudicator game archive.
-  4. The audio modding tool will look for `transient_04.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `101340640` in the Adjudicator game archive.
+  1. The audio modding tool will look for `transient_01.wav` in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`, and will import and patch it into audio source with unique ID `872092613` in the Adjudicator game archive.
+  2. The audio modding tool will look for `transient_02.wav` in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`, and will import and patch it into audio source with unique ID `947154282` in the Adjudicator game archive.
+  3. The audio modding tool will look for `transient_03.wav` in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A33`, and will import and patch it into audio source with unique ID `81887028` in the Adjudicator game archive.
+  4. The audio modding tool will look for `transient_04.wav` in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`, and will import and patch it into audio source with unique ID `101340640` in the Adjudicator game archive.
 - At this point, our specification file should look like the following:
 ```json
 {
     "v": 2,
     "specs": [
         {
-            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+            "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
             "mapping": {
                 "transient_01": "872092613",
                 "transient_02": "947154282",
@@ -158,7 +166,7 @@
     "v": 2,
     "specs": [
         {
-            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
+            "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
             "mapping": {
                 "transient_01": "872092613",
                 "transient_02": "947154282",
@@ -171,7 +179,8 @@
 }
 ```
 - Here, I specify to generate a patch in the Helldivers 2 game data directory.
-- Let save this specification file with the above content with a file extension of `.json`. Remember where you save this file at.
+- Alternatively you can replace with field `workspace` with `G3A3`. This is the same as "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3" since the audio modding tool use the path of `adjudicator.json` as a reference path to look for folder `G3A3`.
+  - This rule is same to field `write_patch_to`.
 
 ![image](https://github.com/user-attachments/assets/dd92e1f7-4056-436c-b153-8cd9614ea889)
 
