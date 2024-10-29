@@ -36,6 +36,7 @@
   - AKM from Insurgency Sandstorm
   - G3A3 from Insurgency Sandstorm
   - Mk14 from Insurgency Sandstorm
+- There's also a folder called `Example` after you unzip the Archive. This folder contains all the audio sources and finalized specification file (`spec.json`) used in this example.
 ### Step 1: Locate and Open Game Archive
 - First, we need to locate and open the game archive for Adjudicator. There are two ways to do it. I will explain both.
 #### Option 1
