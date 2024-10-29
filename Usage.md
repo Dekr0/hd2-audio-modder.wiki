@@ -49,3 +49,11 @@
 ![image](https://github.com/user-attachments/assets/17642ddf-9f7b-48c1-af45-6a60da9e599a)
 
 - Select the one **without** an file extension, and click on "Open" to open the archive.
+#### Option 2
+- You can directly search for the vanilla game archive in the archive search bar. You can either enter keywords or the full game archive ID (In this case, `a66d7cf238070ca7`). 
+  - As you enter more keywords, a list of suggestions will show up at the bottom. 
+  - Use arrow key up and down navigate different suggestions.
+
+![image](https://github.com/user-attachments/assets/cebcb237-852e-4a50-8758-0a4fef056863)
+
+- In our example, there's only one suggestion result that matches up what we want. Hit "Enter" to load the game archive.
