@@ -81,3 +81,5 @@
 - The next three audio sources are come right after each other under `872092613`. We don't need to search for the next three.
 - You can click on one of the audio source (Let say `872092613`) to play its audio. 
 - You can also use arrow key (up and down) to navigate the list of audio sources when you're focus in the tree view that sits on the middle. Click anywhere on the tree view to focus it. Hit "Enter" to play the audio of the current blue highlighted audio source.
+### Step 3: Labelling
+- If you're modding a game archive that you haven't modded before, you will need to go through the list of audio sources to figure out what each audio source is correspond to.
