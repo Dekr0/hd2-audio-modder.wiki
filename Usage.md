@@ -57,7 +57,7 @@
 ![image](https://github.com/user-attachments/assets/cebcb237-852e-4a50-8758-0a4fef056863)
 
 - In our example, there's only one suggestion result that matches up what we want. Hit "Enter" to load the game archive.
-### Step 2: Labelling
+### Step 2: Navigating and Exploring Audio Sources
 - Once the game archive is loaded, you should see the following
 
 ![image](https://github.com/user-attachments/assets/5c8d5c15-7bc6-468d-8dd6-c953f158bd63)
@@ -74,6 +74,10 @@
   - `81887028`
   - `101340640`
 - Instead of scrolling through the list of audio sources, you can use the search bar on the top right to locate a specific audio source.
-- Paste in `872092613` in the search bar, and hit enter. This should highlight the first audio source whose ID matches the search query.
+- Paste in `872092613` in the search bar, and hit enter. This should highlight the first audio source (There's only one) whose ID matches the search query.
 
 ![image](https://github.com/user-attachments/assets/cffee60f-39cb-481a-8de8-5ce39b39999b)
+
+- The next three audio sources are come right after each other under `872092613`. We don't need to search for the next three.
+- You can click on one of the audio source (Let say `872092613`) to play its audio. 
+- You can also use arrow key (up and down) to navigate the list of audio sources when you're focus in the tree view that sits on the middle. Click anywhere on the tree view to focus it. Hit "Enter" to play the audio of the current blue highlighted audio source.
