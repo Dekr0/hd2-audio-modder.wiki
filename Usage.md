@@ -36,7 +36,7 @@
   - AKM from Insurgency Sandstorm
   - G3A3 from Insurgency Sandstorm
   - Mk14 from Insurgency Sandstorm
-- There's also a folder called `Example` after you unzip the Archive. This folder contains all the audio sources and finalized specification file (`spec.json`) used in this example.
+- There's also a folder called `Example` after you unzip the release zip file. This folder contains all the audio sources and finalized specification file (`spec.json`) used in this example.
 
 ![image](https://github.com/user-attachments/assets/e416c1a9-a4bd-47a5-b7c7-b7bbf519f742)
 
