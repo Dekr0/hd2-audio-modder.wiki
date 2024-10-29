@@ -99,14 +99,14 @@
 - In this step, I will be using the audio sources that comes with installation. I will mod G3A3 SFX into Adjudicator first.
 - The audio sources for G3A3 are in the `Example/G3A3` folder. I already name and organize them in the following manner before releasing the installation:
 
-![image](https://github.com/user-attachments/assets/8fce6b19-5bbc-458b-9fe2-a1fab44d0b53)
+![image](https://github.com/user-attachments/assets/f4b34305-6029-42f6-b76d-d91a6a3ff478)
 
 - As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`) when you're moving into Step 5.
 ### Step 5: Writing Specification File
 - We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3` shown at Step 4, and patch them into the four vanilla audio sources we located at Step 3.
 - Let's create a new specification file called `adjudicator.json` in the folder `Example`.
 
-![image](https://github.com/user-attachments/assets/c234084b-e238-4bbe-a1d5-6a4f6c9443ba)
+![image](https://github.com/user-attachments/assets/5063f07f-8e79-4849-8ce5-34c78f7f4763)
 
 - A specification file will starts with a opening curly bracket `{` and ends with a closing curly bracket `}`.
 - Inside the opening curly bracket and closing curly bracket, it must starts with a key-value pair of `"v": 2,`.
@@ -125,7 +125,7 @@
 - Inside of the pair of square bracket `[]` for field `specs`, we will add the following
 ```json
 {
-    "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
+    "workspace": "C:\\Users\\Dekr0\\Desktop\\experimental-0.0.0\\Example\\G3A3",
     "mapping": {
         "transient_01": "872092613",
         "transient_02": "947154282",
@@ -149,7 +149,7 @@
     "v": 2,
     "specs": [
         {
-            "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
+            "workspace": "C:\\Users\\Dekr0\\Desktop\\experimental-0.0.0\\Example\\G3A3",
             "mapping": {
                 "transient_01": "872092613",
                 "transient_02": "947154282",
@@ -166,7 +166,7 @@
     "v": 2,
     "specs": [
         {
-            "workspace": "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3",
+            "workspace": "C:\\Users\\Dekr0\\Desktop\\experimental-0.0.0\\Example\\G3A3",
             "mapping": {
                 "transient_01": "872092613",
                 "transient_02": "947154282",
@@ -179,11 +179,11 @@
 }
 ```
 - Here, I specify to generate a patch in the Helldivers 2 game data directory.
-- Alternatively you can replace with field `workspace` with `G3A3`. This is the same as "C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3" since the audio modding tool use the path of `adjudicator.json` as a reference path to look for folder `G3A3`.
+- Alternatively you can replace with field `workspace` with `G3A3`. This is the same as "C:\\Users\\Dekr0\\Desktop\\experimental-0.0.0\\Example\\G3A3" since the audio modding tool use the path of `adjudicator.json` as a reference path to look for folder `G3A3`.
   - This rule is same to field `write_patch_to`.
+- At this point, your `adjudicator.json` specification file should look like this.
 
-![image](https://github.com/user-attachments/assets/dd92e1f7-4056-436c-b153-8cd9614ea889)
-
+![image](https://github.com/user-attachments/assets/bb980c1e-a0da-4f8c-9476-2b750e118ae4)
 
 ### Step 6: Importing Using Specification File
 - In the audio modding tool, make sure that the audio modding tool still has the Adjudicator game archive loaded. 
