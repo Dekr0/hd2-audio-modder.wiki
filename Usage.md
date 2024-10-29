@@ -9,6 +9,35 @@
   - Linux
 - Unzip the archive at a location where you have a convenience access. Please avoid moving the following content since they are crucial to the normal operation of the executable.
   - `vgmstream-win64` folder (`vgmstream-linux` if you're on Linux)
-  - `hd2_audio_db.db`
+  - `hd2_audio_db.db` file
   - `AudioConversionTemplate` folder
-- Locate the executable  
+  - `theme` folder
+  - `azure.tcl` file
+- Locate the executable (`audio_modder.exe` on Windows, `audio_modder` on Linux) and run it.
+- If this is your first time using `hd2-audio-modder`, a window that similar to File Explorer will show up, and ask you to locate your Helldivers 2 game data folder. This process should only happen once, which is at initial install.
+- If you don't know where your Helldivers 2 game data folder locates at,
+  - Open your Steam client, click on "Library" tab to go to "Library" page
+  - Locate and select Helldivers 2 from all games you have, displayed in the left menu
+  - Right click on the entry you selected, click on "Properties" in the pop up menu
+  - Click on "Installed Files"
+  - Click on "Browse", this will open up File Explorer at the location of Helldivers 2 game directory in your PC 
+    - For example, `D:\Program Files\Steam\steamapps\common\Helldivers 2`
+
+![image](https://github.com/user-attachments/assets/b85cf317-e1f5-42aa-a87f-77d614b69439)
+
+- After locating your Helldivers 2 game data folder, click on "Select Folder". This will serve as a reference place for the modding tool to locate vanilla game archives.
+- Now, you should see the main user interface of `hd2-audio-modder`.
+
+![image](https://github.com/user-attachments/assets/3e0f6de9-5293-4cde-8ac2-1758d2bbad7f)
+
+## Example Walk Through (Modding SFXs of Adjudicator)
+- Here's an example walk through on how to use experimental features to automate and formalize your workflow.
+- Specifically, I will be making three variants of SFX mods for Adjudicator.
+  - AKM from Insurgency Sandstorm
+  - G3A3 from Insurgency Sandstorm
+  - Mk14 from Insurgency Sandstorm
+### Step 1: Locate and Open Game Archive
+- First, we need to locate and open the game archive for Adjudicator. There are two ways to do it. I will explain both.
+#### Option 1
+
+![image](https://github.com/user-attachments/assets/f484d170-4d70-40b3-84d3-16aa56f3ed4c)
