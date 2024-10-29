@@ -37,8 +37,9 @@
   - G3A3 from Insurgency Sandstorm
   - Mk14 from Insurgency Sandstorm
 - There's also a folder called `Example` after you unzip the release zip file. This folder contains all the audio sources and finalized specification file (`spec.json`) used in this example.
+- For learning purpose, we will write a brand new specification file instead of using the one (`spec.json`) already in `Example` folder. I highly recommend to only use `spec.json` if you do something wrong during the walk through tutorial, and you're not sure where it goes wrong. 
 
-![image](https://github.com/user-attachments/assets/e416c1a9-a4bd-47a5-b7c7-b7bbf519f742)
+![image](https://github.com/user-attachments/assets/db4fa77a-a69d-478c-a828-c53e28f94c56)
 
 ### Step 1: Locate and Open Game Archive
 - First, we need to locate and open the game archive for Adjudicator. There are two ways to do it. I will explain both.
@@ -50,9 +51,9 @@
 - A window that similar to "File Explorer" will show up. This is the game data folder of Helldivers 2 in your PC.
 - The game archive that is associated Adjudicator is `a66d7cf238070ca7`. If you're working with other audio archives, please refer [this spreadsheet](https://docs.google.com/spreadsheets/d/1oQys_OI5DWou4GeRE3mW56j7BIi4M7KftBIPAl1ULFw/edit?gid=828891450#gid=828891450) for more information.
 
-![image](https://github.com/user-attachments/assets/17642ddf-9f7b-48c1-af45-6a60da9e599a)
+![image](https://github.com/user-attachments/assets/88e717ed-23d7-4201-a6b4-cf5d0c4676c9)
 
-- Select the one **without** an file extension, and click on "Open" to load the archive.
+- Select the one **without** a file extension, and click on "Open" to load the archive.
 #### Option 2
 - You can directly search for the vanilla game archive in the archive search bar. You can either enter keywords or the full game archive ID (In this case, `a66d7cf238070ca7`). 
   - As you enter more keywords, a list of suggestions will show up at the bottom. 
@@ -101,10 +102,10 @@
 
 ![image](https://github.com/user-attachments/assets/f4b34305-6029-42f6-b76d-d91a6a3ff478)
 
-- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`) when you're moving into Step 5.
+- As you can see, the naming of each of my audio source match up the labels we made at Step 3. Keep this in mind as well as the directory path in this image (`C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`, or something else if you unzip the installation in a different place) when you're moving into Step 5.
 ### Step 5: Writing Specification File
-- We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3` shown at Step 4, and patch them into the four vanilla audio sources we located at Step 3.
-- Let's create a new specification file called `adjudicator.json` in the folder `Example`.
+- We will write a specification file to tell the audio modding tool how to import my four audio sources in directory `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3` (or somewhere else for you) shown at Step 4, and patch them into the four vanilla audio sources we located at Step 3.
+- Let's create a new specification file called `adjudicator.json` in the folder `Example`. Make sure it has a file extension of `.json` or file type of `JSON File` shown in the File Explorer.
 
 ![image](https://github.com/user-attachments/assets/5063f07f-8e79-4849-8ce5-34c78f7f4763)
 
@@ -134,7 +135,7 @@
     }
 }
 ```
-- The above essentially tells the audio modding tool to locate the directory path specified by field `workspace` (In this case, `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`).
+- The above essentially tells the audio modding tool to locate the directory path specified by field `workspace` (In this case, `C:\Users\Dekr0\Desktop\experimental-0.0.0\Example\G3A3`, or something else for you).
   - The double backslashes is a syntax requirement for JSON format files. Make sure to append an extra backslash whenever there's a single backslash in the path.
 - After the audio modding tool locate the directory path in field `workspace`, it then reads a list of key-value pairs in field `mapping`.
 - For each key-value pair, the audio modding will look for a `.wav` file with the name specified by the key, inside the directory path specified by `workspace`. Then, it will import and patch it into an audio source with the unique ID specified by the value into the Adjudicator game archive.
@@ -194,7 +195,7 @@
 
 - Locate the specification file you have written and save at Step 5. Once you locate it, click on "Open" to start the import process.
 
-![image](https://github.com/user-attachments/assets/c246dd81-d454-483f-8af4-9382b5f1126a)
+![image](https://github.com/user-attachments/assets/97e47848-6478-4a38-a9cf-d220bd0acb18)
 
 - If everything goes smoothly, you should see four audio sources in the tree view highlighted with white colour. That indicates there are changes happen to those audio sources. 
 
@@ -209,51 +210,22 @@
 ### Step 7: Reuse
 - You might see where the direction of this step is going to be. Currently, we only make one single variant of SFX for Adjudicator using G3A3 from Insurgency Sandstorm. We still have to two more to go.
 - Since we already have our labelling and specification file prepare, we can reuse them whenever we want to use different external audio sources, as long as you use the same filename for your external audio sources as your labels do.
-- So, I have my other audio sources for AKM and MK14 prepared and organized in the following manner:
+- I will be using the audio sources that comes with installation in the `Example` folder again but they are for AKM and MK14 from Insurgency Sandstorm.
+- If you look at the three folders (`G3A3`, `AKM` and `MK14`) in the `Example` folder, they all have the same structure and filenames (same as the labels we give at Step 3.
 
-![image](https://github.com/user-attachments/assets/4d8dd97c-d23b-4240-9ae2-5768754237b1)
+![image](https://github.com/user-attachments/assets/b42b8583-5f4a-4479-be2a-72921335d376)
 
-- They're exactly identical to the one as we're modding G3A3 SFX to the Adjudicator.
-- Now, we can reuse our specification file with some copy & paste and some minor tweaks on the `write_patch_to` and `workspace` fields. Here's our specification file looks like after modification.
-```json
-{
-    "v": 2,
-    "specs": [
-        {
-            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3",
-            "mapping": {
-                "transient_01": "872092613",
-                "transient_02": "947154282",
-                "transient_03": "81887028",
-                "transient_04": "101340640"
-            },
-            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3"
-        },
-	{
-            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM",
-            "mapping": {
-                "transient_01": "872092613",
-                "transient_02": "947154282",
-                "transient_03": "81887028",
-                "transient_04": "101340640"
-            },
-            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM"
-        },
-	{
-            "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\MK14",
-            "mapping": {
-                "transient_01": "872092613",
-                "transient_02": "947154282",
-                "transient_03": "81887028",
-                "transient_04": "101340640"
-            },
-            "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\MK14"
-        }
-    ]
-}
-```
+- Now, we can reuse our specification file `adjudicator.json` with some copy & paste and some minor tweaks on the `write_patch_to` and `workspace` fields. Here's our specification file `adjudicator.json` looks like after modification.
+
+![image](https://github.com/user-attachments/assets/03f57d4a-e7d0-4e38-acdf-c68d80704849)
+
 - Since my audio sources for AKM and MK14 are in different directories, I need to change the workspace so the audio modding tool can locate them.
 - Also, I change the `write_patch_to` field for each variant of SFX mod for Adjudicator to prevent overwriting each other when generating each respective patch at the same place.
 - Now, you can repeat the same process at Step 6. If you done every correctly, you should see there are three patches, each of them is at different destination.
+  - If something goes wrong and you believe you write something wrong with specification file, you can use the specification file I wrote beforehand (called `spec.json`) for this walk through to import audio sources and generate patches.
 
-![image](https://github.com/user-attachments/assets/8386ae15-797c-4c93-a7d5-5bb43f8a171a)
+![image](https://github.com/user-attachments/assets/2d954651-4453-445b-a1a1-e8a9498af8c6)
+
+- You can locate and load each patch in the audio modding tool through here, and verify all three patches have distinct fire SFXs.
+
+![image](https://github.com/user-attachments/assets/1d82c903-e7d7-44a7-9968-16d4710b60c9)
