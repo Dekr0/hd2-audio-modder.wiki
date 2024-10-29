@@ -126,8 +126,9 @@
 }
 ```
 - The above essentially tells the audio modding tool to locate the directory path specified by field `workspace` (In this case, `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`).
+  - The double backslashes is a syntax requirement for JSON format files. Make sure to append an extra backslash whenever there's a single backslash in the path.
 - After the audio modding tool locate the directory path in field `workspace`, it then reads a list of key-value pairs in field `mapping`.
-- For each key-value pair, the audio modding will look for a `.wav` file with the name specified by the key, inside the directory path specified by `workspace`. Then, it will import and patch it into an audio source with the unique ID specified by the value into the game archive.
+- For each key-value pair, the audio modding will look for a `.wav` file with the name specified by the key, inside the directory path specified by `workspace`. Then, it will import and patch it into an audio source with the unique ID specified by the value into the Adjudicator game archive.
 - Here full explanations to clear out the confusion.
   1. The audio modding tool will look for `transient_01.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `872092613` in the Adjudicator game archive.
   2. The audio modding tool will look for `transient_02.wav` in directory `D:\HD2_SFX\hd2-sfx-project\adj\demo\G3A3`, and will import and patch it into audio source with unique ID `947154282` in the Adjudicator game archive.
@@ -150,7 +151,7 @@
     ]
 }
 ```
-- Lastly, we can add the following **optional** field `write_patch_to`. The value of this field can be a path anywhere in your PC. This field tells the audio modding tool to immediately generate a patch to the specified destination, right after patching all the audio source into the corresponding vanilla audio source in the current opened game archive.
+- Lastly, we can add the following **optional** field `write_patch_to`. The value of this field can be a path anywhere in your PC. This field tells the audio modding tool to immediately generate a patch to the specified destination, right after patching all my audio source into the corresponding vanilla audio source in the current opened game archive (In this case, the Adjudicator game archive).
 ```json
 {
     "v": 2,
@@ -170,7 +171,11 @@
 ```
 - Here, I specify to generate a patch in the Helldivers 2 game data directory.
 - Let save this specification file with the above content with a file extension of `.json`. Remember where you save this file at.
+
+![image](https://github.com/user-attachments/assets/dd92e1f7-4056-436c-b153-8cd9614ea889)
+
+
 ### Step 6: Importing Using Specification File
-- In the audio modding tool, make sure that the audio modding tool still have the Adjudicator game archive loaded. 
+- In the audio modding tool, make sure that the audio modding tool still has the Adjudicator game archive loaded. 
 - Hover mouse cursor on the "File" tab. Under "File" tab, go to "Import". Inside "Import", click on "From spec.json (.wav)"
-- It will show up "File Explorer" to ask you select a given specification file to import your audio sources 
+- It will show up "File Explorer" to ask you select a given specification file to import your audio sources into the currently opened game archive (In this case, the Adjudicator game archive).
