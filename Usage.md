@@ -204,7 +204,7 @@
 ![image](https://github.com/user-attachments/assets/4d8dd97c-d23b-4240-9ae2-5768754237b1)
 
 - They're exactly identical to the one as we're modding G3A3 SFX to the Adjudicator.
-- Now, we can reuse our specification file with some copy & paste and some minor tweaks on the `write_patch_to` fields. Here's our specification file looks like after modification.
+- Now, we can reuse our specification file with some copy & paste and some minor tweaks on the `write_patch_to` and `workspace` fields. Here's our specification file looks like after modification.
 ```json
 {
     "v": 2,
@@ -219,7 +219,7 @@
             },
             "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\G3A3"
         },
-		{
+	{
             "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM",
             "mapping": {
                 "transient_01": "872092613",
@@ -229,7 +229,7 @@
             },
             "write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\AKM"
         },
-		{
+	{
             "workspace": "D:\\HD2_SFX\\hd2-sfx-project\\adj\\demo\\MK14",
             "mapping": {
                 "transient_01": "872092613",
@@ -242,3 +242,8 @@
     ]
 }
 ```
+- Since my audio sources for AKM and MK14 are in different directories, I need to change the workspace so the audio modding tool can locate them.
+- Also, I change the `write_patch_to` field for each variant of SFX mod for Adjudicator to prevent overwriting each other when generating each respective patch at the same place.
+- Now, you can repeat the same process at Step 6. If you done every correctly, you should see there are three patches, each of them is at different destination.
+
+![image](https://github.com/user-attachments/assets/8386ae15-797c-4c93-a7d5-5bb43f8a171a)
