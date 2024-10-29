@@ -150,7 +150,7 @@
     ]
 }
 ```
-- Lastly, we can add the following optional field `write_patch_to`. The value of this field can be a path anywhere in your PC. This field tells the audio modding tool to immediately generate a patch to the specified destination, right after patching my audio sources into the corresponding vanilla audio sources in the Adjudicator game archive.
+- Lastly, we can add the following **optional** field `write_patch_to`. The value of this field can be a path anywhere in your PC. This field tells the audio modding tool to immediately generate a patch to the specified destination, right after patching all the audio source into the corresponding vanilla audio source in the current opened game archive.
 ```json
 {
     "v": 2,
@@ -168,4 +168,9 @@
     ]
 }
 ```
-- In here, I specify to generate a patch in the Helldivers 2 game data directory.
+- Here, I specify to generate a patch in the Helldivers 2 game data directory.
+- Let save this specification file with the above content with a file extension of `.json`. Remember where you save this file at.
+### Step 6: Importing Using Specification File
+- In the audio modding tool, make sure that the audio modding tool still have the Adjudicator game archive loaded. 
+- Hover mouse cursor on the "File" tab. Under "File" tab, go to "Import". Inside "Import", click on "From spec.json (.wav)"
+- It will show up "File Explorer" to ask you select a given specification file to import your audio sources 
