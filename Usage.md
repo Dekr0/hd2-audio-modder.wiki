@@ -4,6 +4,8 @@
 - You can still use this version of `hd2-audio-modder` like the way you use Evelyn's build of `hd2-audio-modder`. 
 - As the name "experimental" suggested, this build of `hd2-audio-modder` will be less stable since it's not battle-tested by multiple users. Bugs will appear but most of them will be related to user interface.
 ## Installation & Running the Executable
+- Before getting a copy of this version of `hd2-audio-modder`, make sure you have Wwise 2023 install.
+  - [Wwise Download Page](https://www.audiokinetic.com/en/download/)
 - To use this version of `hd2-audio-modder`, please go to the release page download `hd2-audio-modder`.
   - [Windows](https://github.com/Dekr0/hd2-audio-modder/releases/download/v0.0.0/experimental-v0.0.0-Windows.zip)
   - [Linux](https://github.com/Dekr0/hd2-audio-modder/releases/download/v0.0.0/experimental-v0.0.0-Linux.zip) (not completely tested yet)
