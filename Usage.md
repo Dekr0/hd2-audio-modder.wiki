@@ -5,8 +5,8 @@
 - As the name "experimental" suggested, this build of `hd2-audio-modder` will be less stable since it's not battle-tested by multiple users. Bugs will appear but most of them will be related to user interface.
 ## Installation & Running the Executable
 - To use this version of `hd2-audio-modder`, please go to the release page download `hd2-audio-modder`.
-  - Windows
-  - Linux (coming soon)
+  - [Windows](https://github.com/Dekr0/hd2-audio-modder/releases/download/v0.0.0/experimental-v0.0.0-Windows.zip)
+  - [Linux](https://github.com/Dekr0/hd2-audio-modder/releases/download/v0.0.0/experimental-v0.0.0-Linux.zip) (not completely tested yet)
 - Unzip the archive at a location where you have a convenience access. Please avoid moving the following content since they are crucial to the normal operation of the executable.
   - `vgmstream-win64` folder (`vgmstream-linux` if you're on Linux)
   - `hd2_audio_db.db` file
