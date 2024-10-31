@@ -98,6 +98,12 @@
   - For `101340640`, let name it `transient_04`
 - If you're wondering why I name them with `transient`, you can quickly take a look on [this guide](https://youtu.be/_J56n496u6k?si=NhbVkJl4tFlf8mGD&t=186) on how to make gun SFX.
 - This is my workflow on labelling and transcribing different audio source, specifically working with weapons and stratagems. If you have a workflow that fit you better, feel free to change it, or leave a message if the current user interface cannot achieve and I will take a look on how to improve the implementation of the user interface.
+#### Using Text Editor Support Multi-Line Editing
+- Editor such as Notepad++, Emacs, Vim, Neovim, VSCode, and Nano all support this type of feature.
+- Some editors like Vim and Neovim even allow you generate a sequence of incremental number very quickly.
+
+
+
 ### Step 4: Preparing and Organizing Your Own Audio Sources
 - In this step, I will be using the audio sources that comes with installation. I will mod G3A3 SFX into Adjudicator first.
 - The audio sources for G3A3 are in the `Example/G3A3` folder. I already name and organize them in the following manner before releasing the installation:
