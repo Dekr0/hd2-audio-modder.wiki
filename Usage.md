@@ -262,3 +262,56 @@
     "write_patch_to": "..." # Root level patch generation. It can be relative path or absolute path. If omit, no patch will be generated.
 }
 ```
+### Advance Example
+```json
+{
+	"v": 2,
+	"specs": [
+		{
+			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_ping",
+			"mapping": {
+				"fire_transient_01_01": "169029097",
+				"fire_transient_01_02": "1015211601",
+				"fire_transient_01_03": "442290325",
+				"fire_transient_01_04": "898053678",
+				"fire_transient_01_05": "506455856",
+				"round_insert_01": "33862804",
+				"round_insert_02": "328988751",
+				"round_insert_03": "953907177",
+				"round_insert_04": "713793748",
+				"round_insert_05": "851446662",
+				"round_insert_06": "181469959"
+			},
+			"write_patch_to": "D:\\Program Files\\Steam\\steamapps\\common\\Helldivers 2\\data"
+		},
+		{
+			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_eject_ping",
+			"mapping": {
+				"bolt_backward_eject_round_01": "472775222",
+				"bolt_backward_eject_round_02": "942907321",
+				"bolt_backward_eject_round_03": "787517884",
+				"bolt_backward_eject_round_04": "710200241",
+				"bolt_backward_eject_round_05": "1029055137",
+				"bolt_backward_eject_round_06": "406717457"
+			}
+		},
+		{
+			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_reload_ping",
+			"mapping": {
+				"reload_bolt_backward_01": "186588060",
+				"reload_bolt_backward_02": "114340262",
+				"reload_bolt_backward_03": "1050768173"
+			}
+		}
+	],
+	"write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_ping_everywhere"
+}
+```
+- This example demonstrate two behaviours.
+- One is you can use audio sources that are in different workspace / directory, and import them together into a game archive
+- Another thing is that you can generate two (you can do as many as you want) variants of SFX mods where one variant will have some audio sources, and then another variant will have all the audio sources from the previous variant plus other audio sources the previous variant doesn't have.
+  - In this example, I generate one patch where constitution will play the M1 Ping sound when firing. And then, I generate another patch where constitution will play the M1 Ping sound whenever it's firing, ejecting round, or reloading.
+  - The process behind this is that as the audio modding tool will generate a patch whenever it encounters the `write_patch_to` field based on what's being import at that point. It happen twice in here.
+  - The first one is at after importing all audio sources from workspace `D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_ping`. The patch is generated at my Helldivers 2 game data folder.
+  - The second one is at after importing all audio sources from another two workspace. The audio modding tool will retain the audio data after importing all audio sources from the first workspace without telling it to do a reset (coming soon).
+- This might come in handy when you work with audio archive where you have different groups of audio sources that are belong to different in-game entity.
