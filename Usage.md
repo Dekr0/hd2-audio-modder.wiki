@@ -268,7 +268,7 @@
 	"v": 2,
 	"specs": [
 		{
-			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_ping",
+			"workspace": "D:\\constitution\\spring_field_ping",
 			"mapping": {
 				"fire_transient_01_01": "169029097",
 				"fire_transient_01_02": "1015211601",
@@ -285,7 +285,7 @@
 			"write_patch_to": "D:\\Program Files\\Steam\\steamapps\\common\\Helldivers 2\\data"
 		},
 		{
-			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_eject_ping",
+			"workspace": "D:\\constitution\\spring_field_eject_ping",
 			"mapping": {
 				"bolt_backward_eject_round_01": "472775222",
 				"bolt_backward_eject_round_02": "942907321",
@@ -296,7 +296,7 @@
 			}
 		},
 		{
-			"workspace": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_reload_ping",
+			"workspace": "D:\\constitution\\spring_field_reload_ping",
 			"mapping": {
 				"reload_bolt_backward_01": "186588060",
 				"reload_bolt_backward_02": "114340262",
@@ -304,7 +304,7 @@
 			}
 		}
 	],
-	"write_patch_to": "D:\\HD2_SFX\\hd2-sfx-project\\constitution\\spring_field_ping_everywhere"
+	"write_patch_to": "D:\\constitution\\spring_field_ping_everywhere"
 }
 ```
 - This example demonstrate two behaviours.
